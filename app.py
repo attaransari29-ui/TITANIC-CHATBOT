@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 st.title("🚢 Titanic Data Chatbot")
 
 # Load dataset
-df = pd.read_csv("backend/titanic_data.csv")
+df = pd.read_csv("titanic_data.csv")
 
 user_question = st.text_input("Ask a question about the Titanic dataset:")
 
