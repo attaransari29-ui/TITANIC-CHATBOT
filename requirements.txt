@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+matplotlib
+streamlit
+requests
+openai
+langchain
+python-dotenv
