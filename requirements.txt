@@ -1,9 +1,6 @@
-fastapi
-uvicorn
+streamlit==1.29.0
 pandas
 matplotlib
-streamlit
-requests
-openai
-langchain
-python-dotenv
+fastapi
+uvicorn
+altair==4.2.2
